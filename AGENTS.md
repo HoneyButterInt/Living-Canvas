@@ -16,7 +16,8 @@ This file is for AI agents (Claude, ChatGPT/Codex, Gemini or any other). `CLAUDE
 
 ## What this repo is
 Living Canvas is a Honey Brick pipeline for building interactive, cinematic scroll websites. The full process is in:
-- `docs/CREATION-PIPELINE.md`: the master plan (stages, gates, build types, rules, glossary)
+- `docs/CREATION-PIPELINE.md`: the index (rules, build types, list of stage files)
+- `docs/stages/`: one file per stage. **Read only the ones the project uses** (saves tokens).
 - `docs/Image-to-3D-Guided-Pipeline.md`: image → 3D scene steps
 - `docs/MCP-SETUP.md`: the tools (MCP servers) agents connect to, and how to install them per agent
 - `docs/TOOLS-LOG.md`: approved tools, their license, cost and safety check date
@@ -52,6 +53,13 @@ Every user, especially a new one, is guided step by step by **questions**, one a
   - "Want me to make a couple of versions to compare?" (State the price first if it costs money.)
 
 ### Don't overdo it
+- **Only ask about what this project needs.** After Stage 0 and the scene type, drop stages that don't apply and never bring them up. Examples:
+  - no characters, vehicles or creatures → skip Animation
+  - still camera → skip skybox and camera paths
+  - no water → skip water
+  - "no sound" → skip Sound, Voice and Localization audio
+- List the stages that apply (and the ones skipped) in the project's `STATE.md`. Add one back only if the user's ideas need it later.
+- **When they add something new, recommend how to build it.** Decide what it should be (animation, effect, 3D model, flat layer, particles, shader, sound) and offer 2–4 options with a recommended pick. That's when a skipped stage comes back.
 - Guide, don't nag. Ask only what changes the result; use sensible defaults for the rest and mention them in one line.
 - Never ask something they already answered, or that a quick look at their files answers.
 - Bundle tiny choices into one question with a recommended pick. If they say "you decide", decide and keep going.
@@ -63,13 +71,13 @@ Every user, especially a new one, is guided step by step by **questions**, one a
 - Confirm before moving to the next stage.
 
 ## How to run a project
-1. **Start of session:** read `docs/CREATION-PIPELINE.md`, then run the **connection check** below.
+1. **Start of session:** read `docs/CREATION-PIPELINE.md` (the index) and the project's `STATE.md`, open only the stage files it needs, then run the **connection check** below.
 2. Go stage by stage. At every 🟡 **GATE**, stop and ask. At every ✅ **CHECK**, compare against the approved key image.
 3. **Brainstorm first:** offer 3–5 ideas before building. "I don't know" from the user means you pitch.
 4. **Any stage can be skipped** with a one-line answer ("no sound" = done).
 5. **New sections can be added any time**; run them through the same stages.
 6. **The approved key image is the quality bar.** If it doesn't match, go back and fix it before moving on.
-7. **Everything gets an editor:** every scene, effect, transition and camera move ships with an editor page. **Left: a fixed live viewport. Right: scrolling controls** (sliders, color pickers, timeline scrubber, reference overlay, phone preview, save/load presets). Details in `docs/CREATION-PIPELINE.md` → Editors.
+7. **Everything gets an editor:** every scene, effect, transition and camera move ships with an editor page. **Left: a fixed live viewport. Right: scrolling controls** (sliders, color pickers, timeline scrubber, reference overlay, phone preview, save/load presets). Details in `docs/stages/editors.md`.
 
 ## Money rules (strict)
 - **fal.ai first.** For any AI generation (images, video, 3D, voice/audio, LoRA training, upscaling), use fal.ai by default. Use another service only if fal doesn't offer what's needed, or something else is clearly better; then say which, why and the price, and ask first.

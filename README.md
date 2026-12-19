@@ -12,7 +12,7 @@ It's a video game with no game: a presentation that looks as good as a cinematic
 
 | Doc | What it covers |
 |---|---|
-| [Creation Pipeline](docs/CREATION-PIPELINE.md) | The master plan, from idea to live site: build types, 12 stages (storyboard → key image → sky → models → textures → lighting → effects → camera → reversible transitions → LoRA style keeping → sound and mixer → site essentials), the performance budget and a plain-English glossary |
+| [Creation Pipeline](docs/CREATION-PIPELINE.md) + [stages/](docs/stages/) | Index + one file per stage: purpose, storyboard, key image, sky, models, textures, lighting, effects, editors, animation, camera, transitions, LoRAs, sound, site essentials, voice, localization, performance, glossary. Agents load only what a project needs. |
 | [MCP Setup](docs/MCP-SETUP.md) | Connect Claude, ChatGPT/Codex or Gemini to the tools (fal, Blender, ElevenLabs, browser tests) so any of them can run the pipeline |
 | [Toolbox](docs/TOOLBOX.md) | Every tool and technique by job: free first, MCP availability, refreshed each project |
 | [Tools Log](docs/TOOLS-LOG.md) | Every approved tool with its license, cost and safety check |
