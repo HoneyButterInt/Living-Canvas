@@ -1,4 +1,4 @@
-## Animation
+## 11 · Animation
 AI video/image (Seedance, Kling video, Flux) = **flat only.** Use for previz or video on a card. Not for 3D motion.
 
 | What | How | Where |

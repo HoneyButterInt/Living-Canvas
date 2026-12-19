@@ -1,4 +1,4 @@
-## 9. Effects
+## 09 · Effects
 - **Water:** keep (Gerstner, FFT, three.js Water/Water2). Tune per image.
 - **Wind/particles:** three.quarks retired → WebGPU particles on flow fields (wind currents), with fallback.
 - **Hover:** light follows cursor · objects lean/glow · ink spreads · paper folds · clay squishes.

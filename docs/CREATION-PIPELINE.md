@@ -74,20 +74,20 @@ Examples: a floating castle firing cannons into smoke clouds; flying through clo
 | [04-sky.md](stages/04-sky.md) | Sky + background | moving camera |
 | [05-models.md](stages/05-models.md) | Models | 3D objects |
 | [06-textures.md](stages/06-textures.md) | Textures | 3D objects |
-| [07-place.md](stages/07-place.md) | Place in world | 3D objects |
+| [07-place-in-world.md](stages/07-place-in-world.md) | Place in world | 3D objects |
 | [08-lighting.md](stages/08-lighting.md) | Lighting + atmosphere | 3D / lit scenes |
 | [09-effects.md](stages/09-effects.md) | Effects | water, particles, hover |
-| [10-camera.md](stages/10-camera.md) | Camera | moving camera |
-| [11-transitions.md](stages/11-transitions.md) | Transitions | more than one screen |
-| [12-loras.md](stages/12-loras.md) | Style keeping (LoRAs) | many screens / one style |
-| [13-sound.md](stages/13-sound.md) | Sound | if sound |
-| [14-site-essentials.md](stages/14-site-essentials.md) | Site essentials | always |
-| [15-voice.md](stages/15-voice.md) | Voice | if voice |
-| [16-localization.md](stages/16-localization.md) | Localization | if other languages |
-| [editors.md](stages/editors.md) | Editors | always |
-| [animation.md](stages/animation.md) | Animation | characters, vehicles, creatures |
-| [performance.md](stages/performance.md) | Performance budget | always |
-| [glossary.md](stages/glossary.md) | Glossary | when a term is unclear |
+| [10-editors.md](stages/10-editors.md) | Editors | always |
+| [11-animation.md](stages/11-animation.md) | Animation | characters, vehicles, creatures |
+| [12-camera.md](stages/12-camera.md) | Camera | moving camera |
+| [13-transitions.md](stages/13-transitions.md) | Transitions | more than one screen |
+| [14-style-loras.md](stages/14-style-loras.md) | Style keeping (LoRAs) | many screens / one style |
+| [15-sound.md](stages/15-sound.md) | Sound | if sound |
+| [16-site-essentials.md](stages/16-site-essentials.md) | Site essentials | always |
+| [17-voice.md](stages/17-voice.md) | Voice | if voice |
+| [18-localization.md](stages/18-localization.md) | Localization | if other languages |
+| [19-performance.md](stages/19-performance.md) | Performance budget | always |
+| [20-glossary.md](stages/20-glossary.md) | Glossary | when a term is unclear |
 
 ## Verify before relying on it
 - newer options at every check

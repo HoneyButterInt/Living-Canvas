@@ -1,4 +1,4 @@
-## Localization
+## 18 · Localization
 - 🟡 Which languages? "English only" ends it.
 - Text in translation files, never in art.
 - Auto-detect + language switch.

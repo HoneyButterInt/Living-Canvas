@@ -1,4 +1,4 @@
-## 8. Lighting + atmosphere
+## 08 · Lighting + atmosphere
 | Part | What | Cost |
 |---|---|---|
 | Sky light (HDR) | Soft light from the sky | Low |

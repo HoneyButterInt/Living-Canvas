@@ -84,7 +84,8 @@ Every user, especially a new one, is guided step by step by **questions**, one a
 4. **Any stage can be skipped** with a one-line answer ("no sound" = done).
 5. **New sections can be added any time**; run them through the same stages.
 6. **The approved key image is the quality bar.** If it doesn't match, go back and fix it before moving on.
-7. **Everything gets an editor:** every scene, effect, transition and camera move ships with an editor page. **Left: a fixed live viewport. Right: scrolling controls** (sliders, color pickers, timeline scrubber, reference overlay, phone preview, save/load presets). Details in `docs/stages/editors.md`.
+7. **Settings must survive rebuilds:** when you update an editor, load the user's last saved settings (auto-save + settings file). Never reset their tuning.
+8. **Everything gets an editor:** every scene, effect, transition and camera move ships with an editor page. **Left: a fixed live viewport. Right: scrolling controls** (sliders, color pickers, timeline scrubber, reference overlay, phone preview, save/load presets). Details in `docs/stages/10-editors.md`.
 
 ## Money rules (strict)
 - **fal.ai first.** For any AI generation (images, video, 3D, voice/audio, LoRA training, upscaling), use fal.ai by default. Use another service only if fal doesn't offer what's needed, or something else is clearly better; then say which, why and the price, and ask first.

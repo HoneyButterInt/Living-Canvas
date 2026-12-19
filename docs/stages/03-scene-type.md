@@ -1,4 +1,4 @@
-## 3. Scene type + layers
+## 03 · Scene type + layers
 🟡 Camera:
 - **Still** → background + 2.5D layers, no skybox.
 - **Drift** → parallax layers + some 3D.

@@ -1,4 +1,4 @@
-## 5. Models
+## 05 · Models
 1. List models (you confirm).
 2. Cut out each object.
 3. 4 views: front, left, back, right.

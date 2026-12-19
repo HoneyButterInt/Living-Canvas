@@ -1,4 +1,4 @@
-## 13. Sound
+## 15 · Sound
 - **Starts muted.** Sound button always visible; choice remembered.
 - 🟡 Sound or no sound?
 

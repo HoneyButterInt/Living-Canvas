@@ -1,4 +1,4 @@
-## 6. Textures
+## 06 · Textures
 - **Material sheet first:** material, color, shine, pattern size, aging. You approve.
 - **Sources:** Poly Haven / ambientCG (free scans) · key image projected on · AI/hand for unseen sides.
 - **Maps:** color · normal · roughness · AO · metal/glow if needed.

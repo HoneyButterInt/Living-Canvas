@@ -1,4 +1,4 @@
-## 11. Transitions
+## 13 · Transitions
 **Rule:** every transition plays backward too. Scroll = timeline.
 
 1. **Storyboard:** you describe → 4–6 frames → 🟡 approve.

@@ -1,4 +1,4 @@
-## 12. Style keeping (LoRAs)
+## 14 · Style keeping (LoRAs)
 **LoRA** = small add-on that teaches an AI one look.
 - Kling can't use LoRAs → LoRA model makes the style, Kling takes it to 8K.
 

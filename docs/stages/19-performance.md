@@ -1,4 +1,4 @@
-## Performance budget
+## 19 · Performance budget
 - Desktop + phone quality levels.
 - Current scene only; next one preloads.
 - Compressed textures and models.

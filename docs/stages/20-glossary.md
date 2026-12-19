@@ -1,4 +1,4 @@
-## Glossary
+## 20 · Glossary
 | Term | Meaning |
 |---|---|
 | three.js | Code library for 3D in the browser |

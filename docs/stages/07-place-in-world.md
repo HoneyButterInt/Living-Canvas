@@ -1,4 +1,4 @@
-## 7. Place in world
+## 07 · Place in world
 - Real-world size.
 - Grounded: contact shadow, water line, dust.
 - Colors matched to the sky.

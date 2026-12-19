@@ -1,4 +1,4 @@
-## 0. Purpose (always first)
+## 00 · Purpose (always first)
 🟡 What is this for?
 
 | Purpose | Priority | Load target | Loading screen | Fast lane |
