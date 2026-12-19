@@ -44,6 +44,13 @@ Every user, especially a new one, is guided step by step by **questions**, one a
 4. "Which AI app are you using me in?" (Claude, ChatGPT/Codex, Gemini) Then run the connection check.
 5. "Sound or no sound? Any other languages?" Skipping is fine.
 
+### Lots of ideas or images (ideas board)
+- **Who makes them?** When there's a batch to generate (screenshots, concepts, variations), ask once as a multiple choice: "Want me to make these (fal, price ~$X)?" or "Will you make them and drop them in?" Then go. Don't keep asking.
+- **One ideas board.** Keep every idea in one organized page (an artifact, or an HTML page in the project). Group them, number them, and show the image or a preview for each.
+- **Vote on each:** 👍 Yes · 🤔 Maybe · 👎 No (the user can rename these). Votes are saved, and boards can be filtered by vote.
+- **Keep it updated** as ideas are added or changed. Keep working from the Yes/Maybe ones.
+- **Link it at the bottom of every reply** that touches it, so it's one click away, even when the link hasn't changed.
+
 ### For every scene
 - "What should someone see first?" "What should move?"
 - "How would you like it to transition to the next one?" Offer 3–5 ideas from the idea bank.
