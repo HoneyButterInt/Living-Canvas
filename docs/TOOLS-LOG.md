@@ -13,3 +13,7 @@ Every tool, library, MCP server or asset source used by Living Canvas, with its 
 | three.quarks | Library | npm | MIT | Free | 2026-12 | **Retired**: poor results |
 | Howler.js / Tone.js | Library | npm | MIT | Free | 2026-12 | Audio |
 | Poly Haven / ambientCG | Asset library | polyhaven.com / ambientcg.com | CC0 | Free | 2026-12 | PBR textures, HDRIs |
+| Replicate MCP | MCP server (alternative) | replicate.com (official) | Service terms | Pay per use | 2026-12 | Not installed; option |
+| Higgsfield MCP | MCP server (alternative) | higgsfield.ai (official) | Service terms | Subscription | 2026-12 | Not installed; avoid community wrappers |
+| Krea MCP | MCP server (alternative) | krea.ai (official) | Service terms | Plan | 2026-12 | Not installed; option |
+| Runway MCP | MCP server (alternative) | runwayml.com (official) | Service terms | Plan | 2026-12 | Not installed; option |

@@ -19,7 +19,7 @@ This repo ships ready-made configs so an agent can run the whole pipeline:
 
 | Server | What it's for | Stages | Source (official) | License / cost | Sign-in |
 |---|---|---|---|---|---|
-| **fal** | Image (Kling), video (Seedance), 3D (Tripo), LoRA training | 1, 2, 5, 11, 12 | fal.ai docs: `https://mcp.fal.ai/mcp-relay` | Service; pay per use | Browser sign-in |
+| **fal** (default for all AI generation) | Image (Kling), video (Seedance), 3D (Tripo), audio, LoRA training | 1, 2, 5, 11, 12 | fal.ai docs: `https://mcp.fal.ai/mcp-relay` | Service; pay per use | Browser sign-in |
 | **Blender (Blender Lab)** | Drive Blender: import, clean, UV, bake, export | 5, 6 | blender.org/lab/mcp-server (official, Blender Foundation) | GPL-3.0; free | Add-on in Blender |
 | **ElevenLabs** | Voice, narration, dubbing, sound effects, music | 13, 14 | ElevenLabs official MCP (`elevenlabs-mcp`) | MIT server; service is paid by plan | API key |
 | **Playwright** | Automated browser tests (layout, phones, screenshots) | all checks | Microsoft (`@playwright/mcp`) | Apache-2.0; free | none |
@@ -65,6 +65,32 @@ codex mcp add chrome-devtools -- npx chrome-devtools-mcp@latest
 2. Install the **MCP** add-on from the official Blender Lab page (blender.org/lab/mcp-server). Enable it, then **start the server** from its panel. Blender must stay open while the agent works.
 3. Connect your agent: in the Claude app use the **Blender** connector; for other agents, follow the client setup on the Blender Lab page.
 4. Turn on the add-on's safety options before running code on real project files, and keep backups.
+
+---
+
+## Other AI generation services (alternatives to fal)
+
+**fal.ai is the default.** These are here so anyone using the pipeline can plug in what they already pay for, and so agents know the safe, official options. Same rules apply: official server only, price first, ask before use, log it in `docs/TOOLS-LOG.md`.
+
+| Service | Best for | Official MCP server | Sign-in | How you pay |
+|---|---|---|---|---|
+| **fal.ai** (default) | Developer-friendly, pay per use, huge model library (Kling, Seedance, Tripo…) | `https://mcp.fal.ai/mcp-relay` | Browser sign-in | Pay per generation |
+| **Replicate** | fal's closest rival: thousands of open models, LoRA hosting | `https://mcp.replicate.com/sse` (or local `replicate-mcp` on npm) | Replicate API token | Pay per generation |
+| **Higgsfield** | Creator app: cinematic camera-move presets, many video models in one place | `https://mcp.higgsfield.ai/mcp` | Higgsfield account (OAuth) | Subscription credits |
+| **Krea** | Real-time image tools, many image/video models | `https://api.krea.ai/mcp` | Krea account (OAuth) or API token | Krea plan |
+| **Runway** | Video generation and editing | Runway MCP (URL on runwayml.com) | Runway account | Runway plan |
+
+**How to pick:**
+- **Pay as you go, AI agents doing the work:** fal or Replicate.
+- **Already have a Higgsfield, Krea or Runway plan:** connect it and use your credits there.
+- Subscriptions break the "one-time purchase" rule for paid tools, so agents must flag the ongoing cost before recommending one.
+
+**Safety:** use only the official servers listed above. Some community wrappers (for example, for Higgsfield) log in by copying your browser session. **Don't use those.**
+
+### Adding one (example: Replicate)
+- **Claude Code:** `claude mcp add --transport sse --scope project replicate https://mcp.replicate.com/sse`
+- **Claude app:** Customize → Connectors → Add custom connector → paste the server URL.
+- **Codex / Gemini:** add the URL as a remote (HTTP) MCP server, then sign in.
 
 ---
 

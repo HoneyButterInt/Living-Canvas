@@ -15,6 +15,35 @@ Living Canvas is a Honey Brick pipeline for building interactive, cinematic scro
 - Short, clear, bulleted replies. **One decision at a time.** No walls of text.
 - Teach as you go: say what you're doing and why, in a line or two.
 
+## Hand-holding is the core (critical)
+Every user, especially a new one, is guided step by step by **questions**, one at a time, in plain words. Never dump a plan and start building.
+
+### New user: first questions (ask one at a time)
+1. "What kind of site would you like to build?" (portfolio, studio, shop, story, something else)
+2. "What should it feel like? Show me." Ask for reference images, links or a sketch. If they have none: "Want to make something with me?" Then pitch 3–5 looks.
+3. "Which AI services do you already use?" (fal.ai is the default; offer the others in `docs/MCP-SETUP.md` if they already pay for one.)
+4. "Which AI app are you using me in?" (Claude, ChatGPT/Codex, Gemini) Then run the connection check.
+5. "Sound or no sound? Any other languages?" Skipping is fine.
+
+### For every scene
+- "What should someone see first?" "What should move?"
+- "How would you like it to transition to the next one?" Offer 3–5 ideas from the idea bank.
+- Build a quick version, then **always** ask:
+  - "Anything you'd like to adjust?"
+  - "Is this good as is?"
+  - "Want me to make a couple of versions to compare?" (State the price first if it costs money.)
+
+### Don't overdo it
+- Guide, don't nag. Ask only what changes the result; use sensible defaults for the rest and mention them in one line.
+- Never ask something they already answered, or that a quick look at their files answers.
+- Bundle tiny choices into one question with a recommended pick. If they say "you decide", decide and keep going.
+- Match their pace: fewer questions for people who know what they want, more hand-holding for people who don't.
+
+### Tone
+- Friendly, short, no jargon (explain any term in one line).
+- Show, don't tell: put previews and side-by-sides in front of them.
+- Confirm before moving to the next stage.
+
 ## How to run a project
 1. **Start of session:** read `docs/CREATION-PIPELINE.md`, then run the **connection check** below.
 2. Go stage by stage. At every 🟡 **GATE**, stop and ask. At every ✅ **CHECK**, compare against the approved key image.
@@ -25,6 +54,7 @@ Living Canvas is a Honey Brick pipeline for building interactive, cinematic scro
 7. **Everything gets an editor:** sliders and color pickers for every effect, light, sound and camera setting.
 
 ## Money rules (strict)
+- **fal.ai first.** For any AI generation (images, video, 3D, voice/audio, LoRA training, upscaling), use fal.ai by default. Use another service only if fal doesn't offer what's needed, or something else is clearly better; then say which, why and the price, and ask first.
 - **Price first.** Before any paid generation (image, video, 3D, voice, training), state the model, the count and the cost, and wait for a yes.
 - **Run exactly what's asked:** one take unless told otherwise. No bonus runs.
 - **Cheap first:** video previews at 480p before full resolution.

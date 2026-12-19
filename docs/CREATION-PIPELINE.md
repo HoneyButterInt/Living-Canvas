@@ -25,6 +25,7 @@
 - **Everything gets an editor.** Every effect, light, sound and camera move gets sliders and color pickers (like the water lab), so it can be tuned without code.
 - **Always check for newer tech.** At every check I look for anything new and better (water, particles, lighting, audio, AI models) before locking a choice.
 - **License check, always.** Every tool and asset gets checked: free for commercial use? Credit required?
+- **fal.ai first.** For any AI generation (images, video, 3D, voice/audio, LoRA training, upscaling), use fal.ai by default. Use another service only if fal doesn't offer what's needed, or something else is clearly better; then say which, why and the price, and ask first.
 - **Paid tools are allowed** if they're a one-time purchase (no subscription). Each one is listed with **price, where to buy it, license and why**.
 - **Safety check, always.** Before using any tool, library, plugin or asset:
   - official source only (the maker's site, GitHub or npm), and it's actively maintained
