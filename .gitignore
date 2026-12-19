@@ -1,0 +1,19 @@
+# Keep generated art, renders, keys and big source files out of the repo
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.exr
+*.hdr
+*.glb
+*.gltf
+*.blend
+*.blend1
+*.mp4
+*.mov
+.env
+.env.*
+*.key
+node_modules/
+.DS_Store
+Thumbs.db
