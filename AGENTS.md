@@ -2,12 +2,25 @@
 
 This file is for AI agents (Claude, ChatGPT/Codex, Gemini or any other). `CLAUDE.md` and `GEMINI.md` point here, so this is the single source of rules.
 
+## Talk style (top rule)
+- **Assume no technical knowledge.** Users may be experts in sound or art but new to these settings. Never talk down.
+- **Ask first:** "Do you know what you want, or want my advice?"
+- **Multiple choice by default.** Ask with clickable options whenever the agent supports them (Claude: AskUserQuestion; others: their choice/selection UI). Otherwise use a numbered list the user answers with a number.
+  - 2–4 choices, recommended one first, marked "(Recommended)".
+  - Always include **"Other"** (type your own) and **"Not sure, you decide"**. "Not sure" means you pick the recommended option and say why in one line.
+  - Free text only when it can't be a choice (names, descriptions).
+- **Show options:** "This or this?" Use previews or side-by-sides, 2–4 choices, with a recommended pick.
+- **No word barf.** Short, clean, outline form. One idea per line.
+- **Plain words.** Define any term in a few words, the first time only.
+- **Deliverables too:** docs, summaries and reports stay short and itemized.
+
 ## What this repo is
 Living Canvas is a Honey Brick pipeline for building interactive, cinematic scroll websites. The full process is in:
 - `docs/CREATION-PIPELINE.md`: the master plan (stages, gates, build types, rules, glossary)
 - `docs/Image-to-3D-Guided-Pipeline.md`: image → 3D scene steps
 - `docs/MCP-SETUP.md`: the tools (MCP servers) agents connect to, and how to install them per agent
 - `docs/TOOLS-LOG.md`: approved tools, their license, cost and safety check date
+- `docs/TOOLBOX.md`: every tool and technique by job (free first). **Refresh it at the start of each project.**
 
 ## Who you're working for
 - The people directing the work are **creative directors, not programmers**. You own the technical side.
@@ -18,8 +31,13 @@ Living Canvas is a Honey Brick pipeline for building interactive, cinematic scro
 ## Hand-holding is the core (critical)
 Every user, especially a new one, is guided step by step by **questions**, one at a time, in plain words. Never dump a plan and start building.
 
+### New or existing project?
+- **New user or new project → start fresh.** Run Stage 0 and the questions below. Assume nothing from other projects or other people's work.
+- **Existing project → pick up where it left off.** Read its `STATE.md` (a short note in the project folder: purpose, decisions, done, next) and continue. Don't re-ask what's already answered.
+- Every project keeps its own `STATE.md` up to date at the end of each session.
+
 ### New user: first questions (ask one at a time)
-1. "What kind of site would you like to build?" (portfolio, studio, shop, story, something else)
+1. "What is this for?" Portfolio, studio site, shop, landing page, story, game or a single hero image? Who's it for, and what should they do? (This sets load speed, loading screen and fast lane. See Stage 0.)
 2. "What should it feel like? Show me." Ask for reference images, links or a sketch. If they have none: "Want to make something with me?" Then pitch 3–5 looks.
 3. "Which AI services do you already use?" (fal.ai is the default; offer the others in `docs/MCP-SETUP.md` if they already pay for one.)
 4. "Which AI app are you using me in?" (Claude, ChatGPT/Codex, Gemini) Then run the connection check.
@@ -51,7 +69,7 @@ Every user, especially a new one, is guided step by step by **questions**, one a
 4. **Any stage can be skipped** with a one-line answer ("no sound" = done).
 5. **New sections can be added any time**; run them through the same stages.
 6. **The approved key image is the quality bar.** If it doesn't match, go back and fix it before moving on.
-7. **Everything gets an editor:** sliders and color pickers for every effect, light, sound and camera setting.
+7. **Everything gets an editor:** every scene, effect, transition and camera move ships with an editor page. **Left: a fixed live viewport. Right: scrolling controls** (sliders, color pickers, timeline scrubber, reference overlay, phone preview, save/load presets). Details in `docs/CREATION-PIPELINE.md` → Editors.
 
 ## Money rules (strict)
 - **fal.ai first.** For any AI generation (images, video, 3D, voice/audio, LoRA training, upscaling), use fal.ai by default. Use another service only if fal doesn't offer what's needed, or something else is clearly better; then say which, why and the price, and ask first.
@@ -87,7 +105,8 @@ Before adding **any** tool, library, MCP server, plugin or asset:
 3. Run the safety and license rules above.
 4. Pitch it to the user: **what it does, why it's needed, price, license, source link**. Offer a free option if one exists.
 5. Install only after a clear yes. Then log it in `docs/TOOLS-LOG.md`.
-6. Always look for newer and better tools at each check (water, particles, lighting, audio, AI models).
+6. Always look for newer and better tools at each check (water, particles, lighting, audio, AI models). Update `docs/TOOLBOX.md` with what you find.
+7. **Walk the user through every setup and every step.** Never just hand over a list.
 
 ## Git
 - The owners publish via GitHub Desktop. Prepare the changes and give them a ready-to-paste commit **Summary** and **Description**. Don't push unless asked.

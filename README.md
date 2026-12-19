@@ -14,6 +14,7 @@ It's a video game with no game: a presentation that looks as good as a cinematic
 |---|---|
 | [Creation Pipeline](docs/CREATION-PIPELINE.md) | The master plan, from idea to live site: build types, 12 stages (storyboard → key image → sky → models → textures → lighting → effects → camera → reversible transitions → LoRA style keeping → sound and mixer → site essentials), the performance budget and a plain-English glossary |
 | [MCP Setup](docs/MCP-SETUP.md) | Connect Claude, ChatGPT/Codex or Gemini to the tools (fal, Blender, ElevenLabs, browser tests) so any of them can run the pipeline |
+| [Toolbox](docs/TOOLBOX.md) | Every tool and technique by job: free first, MCP availability, refreshed each project |
 | [Tools Log](docs/TOOLS-LOG.md) | Every approved tool with its license, cost and safety check |
 | [Image → 3D Guided Pipeline](docs/Image-to-3D-Guided-Pipeline.md) | The detailed walkthrough for turning one image into a real-time 3D scene: 4-view Tripo models, Blender cleanup, UVs, PBR textures, baking, web export, sky, water and effects |
 
@@ -27,6 +28,10 @@ It's a video game with no game: a presentation that looks as good as a cinematic
 ## Run it with any AI agent
 
 `AGENTS.md` holds the rules for every agent. `CLAUDE.md` and `GEMINI.md` point to it, and ready-made MCP configs are included (`.gemini/settings.json` for Gemini CLI, plus setup commands for Claude Code and Codex in the setup doc). Each agent checks its connections at the start of a session and asks before adding any new tool.
+
+## No starter code (on purpose)
+
+The docs are the recipe. The AI writes fresh code for each site, built for that site. Big files (art, models, video, audio) live on storage such as Cloudflare R2, never in git.
 
 ## Standing rules
 

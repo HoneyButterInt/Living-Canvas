@@ -17,3 +17,6 @@ Every tool, library, MCP server or asset source used by Living Canvas, with its 
 | Higgsfield MCP | MCP server (alternative) | higgsfield.ai (official) | Service terms | Subscription | 2026-12 | Not installed; avoid community wrappers |
 | Krea MCP | MCP server (alternative) | krea.ai (official) | Service terms | Plan | 2026-12 | Not installed; option |
 | Runway MCP | MCP server (alternative) | runwayml.com (official) | Service terms | Plan | 2026-12 | Not installed; option |
+| ComfyUI | App (local) | comfy.org / GitHub comfyanonymous | GPL-3.0 | Free (partner API nodes are paid) | 2026-12 | Local video/image + LoRAs |
+| Spark | Library | github.com/sparkjsdev/spark (World Labs) | MIT | Free | 2026-12 | Splat renderer |
+| World Labs Marble | AI service | worldlabs.ai | Service terms | Free tier; paid to export / commercial | 2026-12 | Option, not installed |
